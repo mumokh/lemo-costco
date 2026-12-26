@@ -1,0 +1,1311 @@
+[
+ {
+  "id": "L01",
+  "text": "Imagine running a store where millions of customers willingly pay you an annual fee just for the privilege of shopping.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L02",
+  "text": "Now imagine deliberately refusing to charge them the highest possible price.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L03",
+  "text": "That's Costco.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L04",
+  "text": "In fiscal 2025, Costco generated approximately two hundred seventy billion dollars in merchandise sales.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L05",
+  "text": "But here's the strange part.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L06",
+  "text": "The company operates with a gross margin of approximately eleven percent.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L07",
+  "text": "Most retailers want to make as much money as possible on every product.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L08",
+  "text": "Costco has built its identity around doing almost the opposite.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L09",
+  "text": "It keeps prices low. It limits its product selection. It operates enormous warehouses instead of glamorous shopping centres.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L10",
+  "text": "And it has customers who actively defend the company.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L11",
+  "text": "Why?",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L12",
+  "text": "Because Costco discovered something unusual about human behaviour.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L13",
+  "text": "People don't necessarily need a retailer to make the biggest profit on every transaction.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L14",
+  "text": "They need to believe they're getting an exceptional deal.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L15",
+  "text": "And Costco found a way to turn that belief into a recurring revenue machine.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L16",
+  "text": "But this business model wasn't invented in a corporate boardroom.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L17",
+  "text": "It started with a man who believed traditional retailers were making a fundamental mistake.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L18",
+  "text": "His name was Sol Price.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L19",
+  "text": "In 1976, Price opens something that looks less like a traditional store and more like an industrial supply depot.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L20",
+  "text": "He calls it Price Club.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L21",
+  "text": "The location is a converted airplane hangar in San Diego, California.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L22",
+  "text": "The original idea is straightforward.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L23",
+  "text": "Instead of spending enormous amounts of money making stores attractive, stocking thousands of products, and employing armies of salespeople, why not eliminate much of that overhead?",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L24",
+  "text": "Buy enormous quantities of merchandise.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L25",
+  "text": "Keep operating costs low.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L26",
+  "text": "Sell products at prices traditional retailers struggle to match.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L27",
+  "text": "And charge customers a membership fee.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L28",
+  "text": "Initially, Price Club targets businesses.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L29",
+  "text": "Small business owners need supplies, equipment, and everyday products.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L30",
+  "text": "But Price discovers something important.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L31",
+  "text": "Individual consumers also want access to wholesale prices.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L32",
+  "text": "More members mean more potential customers.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L33",
+  "text": "More customers mean larger orders.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L34",
+  "text": "And larger orders give the company more negotiating power with suppliers.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L35",
+  "text": "This is the foundation of the warehouse club.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L36",
+  "text": "And one of the people who learns this business from the inside is Jim Sinegal.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L37",
+  "text": "Sinegal starts working for Sol Price's FedMart business as a teenager.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L38",
+  "text": "He eventually becomes one of the key executives at Price Club.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L39",
+  "text": "But he has ambitions of his own.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L40",
+  "text": "In 1983, alongside entrepreneur Jeff Brotman, Sinegal launches Costco in Seattle.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L41",
+  "text": "The first warehouse opens with a relatively modest vision.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L42",
+  "text": "Nobody knows that this experiment will eventually become one of the most influential retail businesses in the world.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L43",
+  "text": "In 1993, Costco and Price Club merge.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L44",
+  "text": "The combined business has two hundred six locations and approximately sixteen billion dollars in annual sales.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L45",
+  "text": "The experiment has become an empire.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L46",
+  "text": "But the most interesting part isn't the merger.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L47",
+  "text": "It's the financial architecture underneath the warehouse doors.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L48",
+  "text": "Let's start with the strangest part of Costco's business.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L49",
+  "text": "The membership fee.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L50",
+  "text": "At most retailers, customers walk in, buy something, and leave.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L51",
+  "text": "Costco asks customers to pay before they even begin shopping.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L52",
+  "text": "Think about that.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L53",
+  "text": "A customer pays an annual subscription to access a store.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L54",
+  "text": "It's almost like paying for a streaming service, except instead of watching movies, you're buying enormous quantities of groceries, electronics, furniture, and household supplies.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L55",
+  "text": "But here's where the economics become interesting.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L56",
+  "text": "Imagine a customer pays sixty five dollars for an annual membership.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L57",
+  "text": "That sixty five dollars isn't tied to whether they buy one television or three hundred rolls of toilet paper.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L58",
+  "text": "The fee gives Costco a separate revenue stream before merchandise transactions even begin.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L59",
+  "text": "And when millions of members renew every year, those individual fees become a substantial financial foundation.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L60",
+  "text": "In fiscal 2025, Costco generated approximately five point three billion dollars in membership fee revenue.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L61",
+  "text": "This creates a powerful arrangement.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L62",
+  "text": "The company can prioritize low product prices without depending entirely on merchandise markups to generate its profits.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L63",
+  "text": "But membership fees are only half the story.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L64",
+  "text": "The other half is volume.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L65",
+  "text": "Costco doesn't need to make a huge profit on every individual product.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L66",
+  "text": "Instead, it wants to sell enormous quantities.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L67",
+  "text": "Think of two competing stores.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L68",
+  "text": "Store A makes twenty dollars on one product and sells one hundred units.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L69",
+  "text": "Store B makes five dollars on the same product but sells one thousand units.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L70",
+  "text": "Store A makes two thousand dollars.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L71",
+  "text": "Store B makes five thousand dollars.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L72",
+  "text": "The margins are smaller.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L73",
+  "text": "But the total gross profit is larger.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L74",
+  "text": "That's the logic behind Costco's volume-driven strategy.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L75",
+  "text": "And Costco has another advantage.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L76",
+  "text": "Its warehouses carry a relatively limited selection of products compared with conventional supermarkets.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L77",
+  "text": "Rather than offering dozens of versions of the same item, Costco carefully selects a smaller number of products.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L78",
+  "text": "Fewer products mean less complexity.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L79",
+  "text": "Less complexity means more concentrated purchasing.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L80",
+  "text": "And concentrated purchasing means stronger negotiating power.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L81",
+  "text": "Costco can order huge quantities from suppliers and use that scale to negotiate favourable prices.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L82",
+  "text": "It also uses distribution depots to consolidate shipments and reduce unnecessary handling.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L83",
+  "text": "In other words, Costco doesn't simply sell products cheaply.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L84",
+  "text": "It has redesigned the entire process of getting products from suppliers to customers.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L85",
+  "text": "By now, Costco has built an unusual economic machine.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L86",
+  "text": "But there are several other decisions that make the machine work.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L87",
+  "text": "The first is something customers might not even notice.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L88",
+  "text": "Costco deliberately makes shopping less convenient in certain ways.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L89",
+  "text": "There are no endless aisles of competing brands.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L90",
+  "text": "There are no elaborate product displays.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L91",
+  "text": "Instead, the company focuses on a limited assortment of products it believes customers actually want.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L92",
+  "text": "And then there's Kirkland Signature.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L93",
+  "text": "Introduced in 1995, Kirkland becomes Costco's private-label brand.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L94",
+  "text": "It's an important strategic weapon.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L95",
+  "text": "Instead of relying exclusively on national manufacturers, Costco can develop products under its own brand.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L96",
+  "text": "This gives it more control over product selection, quality specifications, and pricing.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L97",
+  "text": "It also creates something else.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L98",
+  "text": "Trust.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L99",
+  "text": "A customer who buys Kirkland coffee, batteries, clothing, or household products is buying into the same retail brand that already provides their membership.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L100",
+  "text": "Costco isn't just selling individual products anymore.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L101",
+  "text": "It's building an ecosystem of products that reinforce the value of belonging to Costco.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L102",
+  "text": "But there's another trick.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L103",
+  "text": "The treasure hunt.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L104",
+  "text": "Costco doesn't always stock exactly the same selection of non-essential products.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L105",
+  "text": "It creates opportunities for discovery.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L106",
+  "text": "A customer enters to buy milk and toilet paper.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L107",
+  "text": "They leave with a television they didn't know they wanted.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L108",
+  "text": "The warehouse becomes more than a place to purchase necessities.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L109",
+  "text": "It becomes an experience.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L110",
+  "text": "And because the merchandise assortment changes, customers have an incentive to visit regularly.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L111",
+  "text": "But the real financial advantage is happening behind the scenes.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L112",
+  "text": "Costco buys large quantities directly from suppliers.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L113",
+  "text": "Its distribution network is designed to minimize unnecessary storage and handling.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L114",
+  "text": "And sometimes, the company sells inventory before it actually has to pay its suppliers.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L115",
+  "text": "Think about what that means.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L116",
+  "text": "A retailer purchases products, sells them to customers, collects the money, and then pays its suppliers according to agreed payment terms.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L117",
+  "text": "When the timing works in its favour, the retailer can temporarily finance operations using money generated by sales rather than relying entirely on its own cash.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L118",
+  "text": "This is known as a negative working-capital dynamic.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L119",
+  "text": "It's not free money.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L120",
+  "text": "The suppliers still need to be paid.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L121",
+  "text": "But efficient inventory turnover and favourable payment terms can give Costco a substantial operating advantage.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L122",
+  "text": "And Costco has built this advantage into its entire business.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L123",
+  "text": "Its merchandise sales reached approximately two hundred sixty nine point nine billion dollars in fiscal 2025.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L124",
+  "text": "Membership fee revenue reached approximately five point three billion dollars.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L125",
+  "text": "These numbers reveal something important.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L126",
+  "text": "Costco doesn't need enormous margins on individual products.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L127",
+  "text": "It needs enormous scale, efficient operations, and customers who keep returning.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L128",
+  "text": "And that brings us to the most important part.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L129",
+  "text": "The customer.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L130",
+  "text": "Costco's greatest asset might not be its warehouses.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L131",
+  "text": "It might not even be its purchasing power.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L132",
+  "text": "It's the relationship between membership and customer behaviour.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L133",
+  "text": "Here's how the cycle works.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L134",
+  "text": "A customer pays an annual membership fee.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L135",
+  "text": "That customer now has an incentive to shop at Costco enough times to justify the fee.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L136",
+  "text": "They discover that certain products are cheaper.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L137",
+  "text": "They begin buying more.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L138",
+  "text": "As their spending increases, Costco gains more sales volume.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L139",
+  "text": "More volume strengthens its purchasing power.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L140",
+  "text": "Stronger purchasing power helps Costco negotiate better prices.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L141",
+  "text": "Better prices reinforce the value of membership.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L142",
+  "text": "And that makes customers more likely to renew.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L143",
+  "text": "It's a self-reinforcing cycle.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L144",
+  "text": "More members create greater purchasing power.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L145",
+  "text": "Greater purchasing power supports competitive prices.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L146",
+  "text": "Competitive prices encourage customer loyalty.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L147",
+  "text": "And customer loyalty drives membership renewals.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L148",
+  "text": "The numbers show just how powerful this relationship has become.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L149",
+  "text": "In fiscal 2025, Costco reported membership renewal rates of ninety two point three percent in the United States and Canada, and eighty nine point eight percent worldwide.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L150",
+  "text": "In other words, the overwhelming majority of members decide that keeping their membership is worth paying for again.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L151",
+  "text": "That's recurring revenue.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L152",
+  "text": "That's predictable customer behaviour.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L153",
+  "text": "And that's an enormous competitive advantage.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L154",
+  "text": "A traditional retailer has to convince customers to return every time they want to make a sale.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L155",
+  "text": "Costco starts with a customer who has already paid to participate.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L156",
+  "text": "Of course, that doesn't guarantee future purchases.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L157",
+  "text": "But it changes the relationship between the retailer and the customer.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L158",
+  "text": "And the company has built an entire business around that difference.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L159",
+  "text": "Here's the real genius of Costco.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L160",
+  "text": "It doesn't need to win every transaction.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L161",
+  "text": "It doesn't need to sell you the most expensive version of every product.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L162",
+  "text": "It doesn't even need to maximize the profit on every shopping cart.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L163",
+  "text": "It needs to convince you that membership is worth keeping.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L164",
+  "text": "Because once you believe that, the economics start working in Costco's favour.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L165",
+  "text": "You return.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L166",
+  "text": "You buy more.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L167",
+  "text": "You recommend it to friends.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L168",
+  "text": "And when the membership renewal arrives, you have to decide whether walking away is worth losing access to the value you've come to expect.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L169",
+  "text": "But this model isn't invincible.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L170",
+  "text": "Costco has to maintain its price advantage.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L171",
+  "text": "It has to keep suppliers competitive.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L172",
+  "text": "It has to control operating expenses.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L173",
+  "text": "And it has to keep delivering enough value to justify the membership fee.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L174",
+  "text": "If customers stop believing the savings are worth the annual payment, the entire flywheel becomes weaker.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L175",
+  "text": "The company's greatest strength is also its greatest obligation.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L176",
+  "text": "It cannot simply become another expensive retailer.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L177",
+  "text": "Because the promise of Costco is the business.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L178",
+  "text": "Most retailers make money by selling you products.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L179",
+  "text": "Costco built a business around selling you access to a better deal.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L180",
+  "text": "And then it engineered almost everything else around keeping that promise.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L181",
+  "text": "The warehouses. The pallets. The limited selection.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L182",
+  "text": "The private-label products. The membership cards.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L183",
+  "text": "All of it serves one economic objective.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L184",
+  "text": "Make customers believe they're getting more value than they're paying for.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L185",
+  "text": "Because in retail, the most powerful customer isn't necessarily the one who spends the most money once.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L186",
+  "text": "It's the one who keeps coming back.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "id": "L187",
+  "text": "And Costco figured that out decades ago.",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "lang": "en-us"
+ }
+]

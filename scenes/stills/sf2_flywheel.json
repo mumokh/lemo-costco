@@ -1,0 +1,2 @@
+{ "extends": "scenes/film.json", "out": "sf2_flywheel.jpg", "size": [1920, 1080], "t": 615, "hand": 0,
+  "cam": { "x": 3600, "y": 3100, "z": 0.78, "roll": 0, "moves": [] } }

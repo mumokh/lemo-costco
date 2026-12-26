@@ -1,0 +1,14 @@
+# build outputs
+out/
+audio/stems/
+stills/poster_*.jpg
+*.mp4
+!stills/*.jpg
+
+# the library is cloned at build time, never committed
+lib/
+.lemo-deps.lock
+
+# python
+__pycache__/
+*.pyc

@@ -1,0 +1,2 @@
+{ "extends": "scenes/film.json", "out": "sf3_verdict.jpg", "size": [1920, 1080], "t": 730, "hand": 0,
+  "cam": { "x": 1350, "y": 3350, "z": 0.87, "roll": 0, "moves": [] } }

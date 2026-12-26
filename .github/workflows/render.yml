@@ -1,0 +1,170 @@
+# How Costco Built Its Unusual Business Model — Engineering Briefing Board
+# Full cloud render: TTS (if needed) → scene JSON → camera/reading checks →
+# picture (headless JPEG → ffmpeg) → score & mix → subtitles → master → poster.
+#
+# The heavy work runs here, not on a machine: push to this repo and the .mp4,
+# poster.jpg and .srt come back as artifacts.
+#
+# Two sources of truth:
+#   this repo (project: index.html, scenes/, audio/, kit/, tools/, ...)
+#   the Lemo-Opuscar library (core/, plugin/, tools/fetch.sh, requirements*.txt)
+# The library is cloned to ./lib at build time and is never committed.
+
+name: render
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+# only one render per ref at a time; a push supersedes an in-flight one
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  LIB_NAME: lemo-opuscar
+  LIB_REPO: https://github.com/lemomo-ai/lemo-opuscar.git
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out the project
+        uses: actions/checkout@v4
+
+      - name: Check out the style library
+        run: git clone --depth 1 "$LIB_REPO" lib
+
+      - name: Node 20
+        uses: actions/setup-node@v4
+        with: { node-version: 20 }
+
+      - name: Python 3.12
+        uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+
+      - name: ffmpeg 7+ (static build; Ubuntu ships 6.x and mux.sh rejects it)
+        run: |
+          sudo curl -fsSL -o /usr/local/bin/ffmpeg  https://johnvansickle.com/ffmpeg/latest/ffmpeg
+          sudo curl -fsSL -o /usr/local/bin/ffprobe https://johnvansickle.com/ffmpeg/latest/ffprobe
+          sudo chmod +x /usr/local/bin/ffmpeg /usr/local/bin/ffprobe
+          ffmpeg -version | head -1
+
+      - name: "Library packages (core + voice tiers: node, headless browser, venv, faster-whisper)"
+        run: |
+          export LIB="$(pwd)/lib"
+          export LEMO_OPUSCAR_HOME="$LIB"
+          sh "$LIB/plugin/skills/lemo-opuscar/scripts/setup.sh" deps voice
+
+      - name: "Fetch the sample libraries mix.py plays (CC0: vsco2ce, vcsl, freepats)"
+        run: |
+          export LEMO_OPUSCAR_HOME="$(pwd)/lib"
+          for l in vsco2ce vcsl freepats; do
+            sh "$(pwd)/lib/tools/fetch.sh" instruments "$l"
+          done
+
+      - name: Fonts (SIL OFL; skipped when committed under kit/fonts)
+        run: |
+          f=kit/fonts
+          for n in Archivo-VF.ttf IBMPlexMono-Medium.ttf IBMPlexMono-SemiBold.ttf LXGWMarkerGothic-sub.woff2 NotoSansSC-500-sub.woff2 NotoSansSC-700-sub.woff2 NotoSansSC-900-sub.woff2; do
+            [ -f "$f/$n" ] || { python3 tools/fetch_fonts.py; break; }
+          done
+
+      - name: Voice (regenerate only if audio/vo is not committed; keeps dur.json the single source of timing)
+        run: |
+          set -e
+          export LEMO_OPUSCAR_HOME="$(pwd)/lib"
+          if [ ! -f audio/vo/L9.wav ]; then
+            sh "$(pwd)/lib/tools/fetch.sh" voice            # Kokoro model, ~350 MB
+            "$(pwd)/lib/.venv/bin/python" "$(pwd)/lib/core/tts/tts.py" audio/lines.json audio/vo
+          else
+            echo "audio/vo committed — skipping TTS"
+          fi
+
+      - name: Generate scene + subtitle timings (the single source of truth)
+        run: python3 scenes/_gen_film.py
+
+      # ── gates that protect the style invariants (camera continuity, readable type) ──
+      - name: Camera check (one continuous move, no cuts; reveal discipline)
+        run: |
+          export LIB="$(pwd)/lib"
+          node tools/camcheck.mjs
+
+      - name: Reading-time check (every on-screen piece stays readable)
+        run: |
+          export LIB="$(pwd)/lib"
+          cd lib && node core/render/readcheck.mjs ".." --step 0.05
+
+      # ── picture → sound → subtitles → master ──
+      - name: Events
+        run: |
+          export LIB="$(pwd)/lib"
+          cd lib && node core/render/events.mjs ".."
+
+      - name: Render picture (headless JPEG @ 24 fps → ffmpeg)
+        run: |
+          export LIB="$(pwd)/lib"
+          mkdir -p out
+          cd lib && node core/render/video.mjs ".." --fps 24 --workers 4 --out "../out/video.mp4"
+
+      - name: Score, foley and mix (→ out/mix.wav + stems)
+        run: |
+          export LIB="$(pwd)/lib"
+          "$LIB/.venv/bin/python" audio/mix.py
+
+      - name: Subtitles (→ out/costco.srt)
+        run: |
+          export LIB="$(pwd)/lib"
+          "$LIB/.venv/bin/python" "$LIB/core/render/srt.py" audio/cues.json out/costco.srt
+
+      - name: Subtitle check (English-only, one line per cue)
+        run: |
+          export LIB="$(pwd)/lib"
+          node tools/subcheck.mjs out/costco.srt
+
+      - name: Master (two-pass loudnorm −14 LUFS, film grain)
+        run: |
+          export LIB="$(pwd)/lib"
+          sh "$LIB/core/render/mux.sh" out/video.mp4 out/mix.wav out/costco.mp4 24 1
+
+      - name: Poster (the flywheel shot)
+        run: |
+          export LIB="$(pwd)/lib"
+          node "$LIB/core/render/still.mjs" . 615 --prefix poster_ --out stills
+          cp stills/poster_615.jpg out/poster.jpg
+
+      # ── reports (advisory: they must not block the picture) ──
+      - name: Music-grid report (advisory — visual hits are anchored to the spoken word, not the 104 BPM grid)
+        run: python3 tools/cuecheck.py --grid 0.14423076923076923 --tol 0.03 || true
+
+      - name: Rhythm report (→ out/rhythm.csv)
+        run: |
+          export LIB="$(pwd)/lib"
+          "$LIB/.venv/bin/python" tools/rhythm_report.py out/costco.mp4 || true
+
+      - name: Speech check on the source voice (advisory)
+        run: |
+          export LIB="$(pwd)/lib"
+          "$LIB/.venv/bin/python" "$LIB/core/tts/asr_check.py" audio/lines.json audio/vo --lang en || true
+
+      - name: Speech check on the final mix (advisory)
+        run: |
+          export LIB="$(pwd)/lib"
+          "$LIB/.venv/bin/python" tools/final_asr.py out/costco.mp4 --model base.en || true
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: costco-film
+          path: |
+            out/costco.mp4
+            out/costco.srt
+            out/poster.jpg
+            out/rhythm.csv
+            stills/*.jpg
+          if-no-files-found: warn

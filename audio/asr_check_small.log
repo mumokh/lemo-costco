@@ -1,0 +1,188 @@
+OK   L01 | Imagine running a store where millions of customers willingly pay you an annual fee just for the privilege of shopping. → Imagine running a store where millions of customers willingly pay you an annual fee just for the privilege of shopping. 
+OK   L02 | Now imagine deliberately refusing to charge them the highest possible price. → Now imagine deliberately refusing to charge them the highest possible price. 
+OK   L03 | That's Costco. → That's Costco. 
+DIFF L04 | In fiscal 2025, Costco generated approximately two hundred seventy billion dollars in merchandise sales. → In fiscal 2025, cost code generated approximately $270 billion in merchandise sales. 
+OK   L05 | But here's the strange part. → But here's the strange part. 
+DIFF L06 | The company operates with a gross margin of approximately eleven percent. → The company operates with a gross margin of approximately 11%. 
+OK   L07 | Most retailers want to make as much money as possible on every product. → Most retailers want to make as much money as possible on every product. 
+OK   L08 | Costco has built its identity around doing almost the opposite. → Costco has built its identity around doing almost the opposite. 
+DIFF L09 | It keeps prices low. It limits its product selection. It operates enormous warehouses instead of glamorous shopping centres. → It keeps prices low. It limits its product selection. It operates enormous warehouses instead of glamorous shopping centers. 
+OK   L10 | And it has customers who actively defend the company. → And it has customers who actively defend the company. 
+OK   L11 | Why? → Why? 
+DIFF L12 | Because Costco discovered something unusual about human behaviour. → Because Costco discovered something unusual about human behavior. 
+OK   L13 | People don't necessarily need a retailer to make the biggest profit on every transaction. → People don't necessarily need a retailer to make the biggest profit on every transaction. 
+OK   L14 | They need to believe they're getting an exceptional deal. → They need to believe they're getting an exceptional deal. 
+OK   L15 | And Costco found a way to turn that belief into a recurring revenue machine. → And Costco found a way to turn that belief into a recurring revenue machine. 
+OK   L16 | But this business model wasn't invented in a corporate boardroom. → But this business model wasn't invented in a corporate boardroom. 
+OK   L17 | It started with a man who believed traditional retailers were making a fundamental mistake. → It started with a man who believed traditional retailers were making a fundamental mistake. 
+DIFF L18 | His name was Sol Price. → His name was Saul Price. 
+DIFF L19 | In 1976, Price opens something that looks less like a traditional store and more like an industrial supply depot. → In 1976, price opened something that looks less like a traditional store and more like an industrial supply depot. 
+OK   L20 | He calls it Price Club. → He calls it Price Club. 
+OK   L21 | The location is a converted airplane hangar in San Diego, California. → The location is a converted airplane hangar in San Diego, California. 
+OK   L22 | The original idea is straightforward. → The original idea is straightforward. 
+OK   L23 | Instead of spending enormous amounts of money making stores attractive, stocking thousands of products, and employing armies of salespeople, why not eliminate much of that overhead? → Instead of spending enormous amounts of money making stores attractive, stocking thousands of products, and employing armies of salespeople, why not eliminate much of that overhead? 
+OK   L24 | Buy enormous quantities of merchandise. → Buy enormous quantities of merchandise. 
+OK   L25 | Keep operating costs low. → Keep operating costs low. 
+OK   L26 | Sell products at prices traditional retailers struggle to match. → Sell products at prices traditional retailers struggle to match. 
+OK   L27 | And charge customers a membership fee. → and charge customers a membership fee. 
+OK   L28 | Initially, Price Club targets businesses. → Initially, Price Club targets businesses. 
+OK   L29 | Small business owners need supplies, equipment, and everyday products. → Small business owners need supplies, equipment, and everyday products. 
+OK   L30 | But Price discovers something important. → But price discovers something important. 
+OK   L31 | Individual consumers also want access to wholesale prices. → Individual consumers also want access to wholesale prices. 
+OK   L32 | More members mean more potential customers. → More members mean more potential customers. 
+OK   L33 | More customers mean larger orders. → More customers mean larger orders. 
+OK   L34 | And larger orders give the company more negotiating power with suppliers. → And larger orders give the company more negotiating power with suppliers. 
+OK   L35 | This is the foundation of the warehouse club. → This is the foundation of the warehouse club. 
+DIFF L36 | And one of the people who learns this business from the inside is Jim Sinegal. → And one of the people who learns this business from the inside is Jim Seingle. 
+DIFF L37 | Sinegal starts working for Sol Price's FedMart business as a teenager. → Syngle starts working for Sol Price's Fed Mart business as a teenager. 
+OK   L38 | He eventually becomes one of the key executives at Price Club. → He eventually becomes one of the key executives at Price Club. 
+OK   L39 | But he has ambitions of his own. → But he has ambitions of his own. 
+DIFF L40 | In 1983, alongside entrepreneur Jeff Brotman, Sinegal launches Costco in Seattle. → In 1983, alongside entrepreneur Jeff Brotman, Seingle launches Costco in Seattle. 
+OK   L41 | The first warehouse opens with a relatively modest vision. → The first warehouse opens with a relatively modest vision. 
+OK   L42 | Nobody knows that this experiment will eventually become one of the most influential retail businesses in the world. → Nobody knows that this experiment will eventually become one of the most influential retail businesses in the world. 
+DIFF L43 | In 1993, Costco and Price Club merge. → In 1993, Costco and Price Club merged. 
+DIFF L44 | The combined business has two hundred six locations and approximately sixteen billion dollars in annual sales. → The combined business has 206 locations and approximately $16 billion in annual sales. 
+OK   L45 | The experiment has become an empire. → The experiment has become an empire. 
+OK   L46 | But the most interesting part isn't the merger. → But the most interesting part isn't the merger. 
+OK   L47 | It's the financial architecture underneath the warehouse doors. → It's the financial architecture underneath the warehouse doors. 
+OK   L48 | Let's start with the strangest part of Costco's business. → Let's start with the strangest part of Costco's business. 
+OK   L49 | The membership fee. → The membership fee. 
+OK   L50 | At most retailers, customers walk in, buy something, and leave. → At most retailers, customers walk in, buy something, and leave. 
+OK   L51 | Costco asks customers to pay before they even begin shopping. → Costco asks customers to pay before they even begin shopping. 
+OK   L52 | Think about that. → Think about that. 
+OK   L53 | A customer pays an annual subscription to access a store. → A customer pays an annual subscription to access a store. 
+OK   L54 | It's almost like paying for a streaming service, except instead of watching movies, you're buying enormous quantities of groceries, electronics, furniture, and household supplies. → It's almost like paying for a streaming service, except instead of watching movies, you're buying enormous quantities of groceries, electronics, furniture, and household supplies. 
+OK   L55 | But here's where the economics become interesting. → But here's where the economics become interesting. 
+DIFF L56 | Imagine a customer pays sixty five dollars for an annual membership. → Imagine a customer pays $65 for an annual membership. 
+DIFF L57 | That sixty five dollars isn't tied to whether they buy one television or three hundred rolls of toilet paper. → That $65 isn't tied to whether they buy one television or 300 rolls of toilet paper. 
+OK   L58 | The fee gives Costco a separate revenue stream before merchandise transactions even begin. → The fee gives Costco a separate revenue stream before merchandise transactions even begin. 
+OK   L59 | And when millions of members renew every year, those individual fees become a substantial financial foundation. → And when millions of members renew every year, those individual fees become a substantial financial foundation. 
+DIFF L60 | In fiscal 2025, Costco generated approximately five point three billion dollars in membership fee revenue. → In fiscal 2025, cost code generated approximately $5.3 billion in membership fee revenue. 
+OK   L61 | This creates a powerful arrangement. → This creates a powerful arrangement. 
+OK   L62 | The company can prioritize low product prices without depending entirely on merchandise markups to generate its profits. → The company can prioritize low product prices, without depending entirely on merchandise markups to generate its profits. 
+OK   L63 | But membership fees are only half the story. → But membership fees are only half the story. 
+OK   L64 | The other half is volume. → The other half is volume. 
+OK   L65 | Costco doesn't need to make a huge profit on every individual product. → Costco doesn't need to make a huge profit on every individual product. 
+OK   L66 | Instead, it wants to sell enormous quantities. → Instead, it wants to sell enormous quantities. 
+OK   L67 | Think of two competing stores. → Think of two competing stores. 
+DIFF L68 | Store A makes twenty dollars on one product and sells one hundred units. → Stora makes $20 on one product and sells 100 units. 
+DIFF L69 | Store B makes five dollars on the same product but sells one thousand units. → Store B makes $5 on the same product, but sells 1,000 units. 
+DIFF L70 | Store A makes two thousand dollars. → Store makes $2,000. 
+DIFF L71 | Store B makes five thousand dollars. → Store B makes $5,000. 
+OK   L72 | The margins are smaller. → The margins are smaller. 
+OK   L73 | But the total gross profit is larger. → But the total gross profit is larger. 
+OK   L74 | That's the logic behind Costco's volume-driven strategy. → That's the logic behind Costco's volume-driven strategy. 
+OK   L75 | And Costco has another advantage. → And Costco has another advantage. 
+OK   L76 | Its warehouses carry a relatively limited selection of products compared with conventional supermarkets. → Its warehouses carry a relatively limited selection of products compared with conventional supermarkets. 
+OK   L77 | Rather than offering dozens of versions of the same item, Costco carefully selects a smaller number of products. → Rather than offering dozens of versions of the same item, CostCo carefully selects a smaller number of products. 
+OK   L78 | Fewer products mean less complexity. → Fewer products mean less complexity. 
+OK   L79 | Less complexity means more concentrated purchasing. → Less complexity means more concentrated purchasing. 
+OK   L80 | And concentrated purchasing means stronger negotiating power. → And concentrated purchasing means stronger negotiating power. 
+DIFF L81 | Costco can order huge quantities from suppliers and use that scale to negotiate favourable prices. → Costco can order huge quantities from suppliers and use that scale to negotiate favorable prices. 
+OK   L82 | It also uses distribution depots to consolidate shipments and reduce unnecessary handling. → It also uses distribution depots to consolidate shipments and reduce unnecessary handling. 
+OK   L83 | In other words, Costco doesn't simply sell products cheaply. → In other words, Costco doesn't simply sell products cheaply. 
+OK   L84 | It has redesigned the entire process of getting products from suppliers to customers. → It has redesigned the entire process of getting products from suppliers to customers. 
+OK   L85 | By now, Costco has built an unusual economic machine. → By now, Costco has built an unusual economic machine. 
+OK   L86 | But there are several other decisions that make the machine work. → But there are several other decisions that make the machine work. 
+OK   L87 | The first is something customers might not even notice. → The first is something customers might not even notice. 
+OK   L88 | Costco deliberately makes shopping less convenient in certain ways. → Costco deliberately makes shopping less convenient in certain ways. 
+OK   L89 | There are no endless aisles of competing brands. → There are no endless aisles of competing brands. 
+OK   L90 | There are no elaborate product displays. → There are no elaborate product displays. 
+OK   L91 | Instead, the company focuses on a limited assortment of products it believes customers actually want. → Instead, the company focuses on a limited assortment of products it believes customers actually want. 
+OK   L92 | And then there's Kirkland Signature. → And then there's Kirkland Signature. 
+OK   L93 | Introduced in 1995, Kirkland becomes Costco's private-label brand. → Introduced in 1995, Kirkland becomes Costco's private label brand. 
+OK   L94 | It's an important strategic weapon. → It's an important strategic weapon. 
+OK   L95 | Instead of relying exclusively on national manufacturers, Costco can develop products under its own brand. → Instead of relying exclusively on national manufacturers, Costco can develop products under its own brand. 
+OK   L96 | This gives it more control over product selection, quality specifications, and pricing. → This gives it more control over product selection, quality specifications, and pricing. 
+OK   L97 | It also creates something else. → It also creates something else. 
+OK   L98 | Trust. → Trust. 
+OK   L99 | A customer who buys Kirkland coffee, batteries, clothing, or household products is buying into the same retail brand that already provides their membership. → A customer who buys Kirkland coffee, batteries, clothing, or household products is buying into the same retail brand that already provides their membership. 
+OK   L100 | Costco isn't just selling individual products anymore. → Costco isn't just selling individual products anymore. 
+OK   L101 | It's building an ecosystem of products that reinforce the value of belonging to Costco. → It's building an ecosystem of products that reinforce the value of belonging to Costco. 
+OK   L102 | But there's another trick. → But there's another trick. 
+OK   L103 | The treasure hunt. → The Treasure Hunt 
+OK   L104 | Costco doesn't always stock exactly the same selection of non-essential products. → Costco doesn't always stock exactly the same selection of non-essential products. 
+OK   L105 | It creates opportunities for discovery. → It creates opportunities for discovery. 
+OK   L106 | A customer enters to buy milk and toilet paper. → A customer enters to buy milk and toilet paper. 
+OK   L107 | They leave with a television they didn't know they wanted. → They leave with a television they didn't know they wanted. 
+OK   L108 | The warehouse becomes more than a place to purchase necessities. → The warehouse becomes more than a place to purchase necessities. 
+OK   L109 | It becomes an experience. → It becomes an experience. 
+OK   L110 | And because the merchandise assortment changes, customers have an incentive to visit regularly. → And because the merchandise assortment changes, customers have an incentive to visit regularly. 
+OK   L111 | But the real financial advantage is happening behind the scenes. → But the real financial advantage is happening behind the scenes. 
+OK   L112 | Costco buys large quantities directly from suppliers. → Costco buys large quantities directly from suppliers. 
+OK   L113 | Its distribution network is designed to minimize unnecessary storage and handling. → Its distribution network is designed to minimize unnecessary storage and handling. 
+OK   L114 | And sometimes, the company sells inventory before it actually has to pay its suppliers. → And sometimes the company sells inventory before it actually has to pay its suppliers. 
+OK   L115 | Think about what that means. → Think about what that means. 
+OK   L116 | A retailer purchases products, sells them to customers, collects the money, and then pays its suppliers according to agreed payment terms. → A retailer purchases products, sells them to customers, collects the money, and then pays its suppliers according to agreed payment terms. 
+DIFF L117 | When the timing works in its favour, the retailer can temporarily finance operations using money generated by sales rather than relying entirely on its own cash. → When the timing works in its favor, the retailer can temporarily finance operations using money generated by sales rather than relying entirely on its own cash. 
+OK   L118 | This is known as a negative working-capital dynamic. → This is known as a negative working capital dynamic. 
+OK   L119 | It's not free money. → It's not free money. 
+OK   L120 | The suppliers still need to be paid. → The suppliers still need to be paid. 
+DIFF L121 | But efficient inventory turnover and favourable payment terms can give Costco a substantial operating advantage. → But efficient inventory turnover and favorable payment terms can give Costco a substantial operating advantage. 
+OK   L122 | And Costco has built this advantage into its entire business. → And Costco has built this advantage into its entire business. 
+DIFF L123 | Its merchandise sales reached approximately two hundred sixty nine point nine billion dollars in fiscal 2025. → Its merchandise sales reached approximately $269.9 billion in fiscal 2025. 
+DIFF L124 | Membership fee revenue reached approximately five point three billion dollars. → Membership fee revenue reached approximately $5.3 billion. 
+OK   L125 | These numbers reveal something important. → These numbers reveal something important. 
+OK   L126 | Costco doesn't need enormous margins on individual products. → Costco doesn't need enormous margins on individual products. 
+OK   L127 | It needs enormous scale, efficient operations, and customers who keep returning. → It needs enormous scale, efficient operations, and customers who keep returning. 
+OK   L128 | And that brings us to the most important part. → And that brings us to the most important part. 
+OK   L129 | The customer. → The Customer 
+OK   L130 | Costco's greatest asset might not be its warehouses. → Costco's greatest asset might not be its warehouses. 
+OK   L131 | It might not even be its purchasing power. → It might not even be its purchasing power. 
+DIFF L132 | It's the relationship between membership and customer behaviour. → It's the relationship between membership and customer behavior. 
+OK   L133 | Here's how the cycle works. → Here's how the cycle works. 
+OK   L134 | A customer pays an annual membership fee. → A customer pays an annual membership fee. 
+OK   L135 | That customer now has an incentive to shop at Costco enough times to justify the fee. → That customer now has an incentive to shop at Costco enough times to justify the fee. 
+OK   L136 | They discover that certain products are cheaper. → They discover that certain products are cheaper. 
+OK   L137 | They begin buying more. → They begin buying more. 
+OK   L138 | As their spending increases, Costco gains more sales volume. → As their spending increases, Costco gains more sales volume. 
+OK   L139 | More volume strengthens its purchasing power. → More volume strengthens its purchasing power. 
+OK   L140 | Stronger purchasing power helps Costco negotiate better prices. → Stronger purchasing power helps Costco negotiate better prices. 
+OK   L141 | Better prices reinforce the value of membership. → Better prices reinforce the value of membership. 
+OK   L142 | And that makes customers more likely to renew. → And that makes customers more likely to renew. 
+OK   L143 | It's a self-reinforcing cycle. → It's a self-reinforcing cycle. 
+OK   L144 | More members create greater purchasing power. → More members create greater purchasing power. 
+OK   L145 | Greater purchasing power supports competitive prices. → Greater purchasing power supports competitive prices. 
+OK   L146 | Competitive prices encourage customer loyalty. → Competitive prices encourage customer loyalty. 
+OK   L147 | And customer loyalty drives membership renewals. → And customer loyalty drives membership renewals. 
+OK   L148 | The numbers show just how powerful this relationship has become. → The numbers show just how powerful this relationship has become. 
+DIFF L149 | In fiscal 2025, Costco reported membership renewal rates of ninety two point three percent in the United States and Canada, and eighty nine point eight percent worldwide. → In fiscal 2025, Costco reported membership renewal rates of 92.3% in the United States and Canada and 89.8% worldwide. 
+OK   L150 | In other words, the overwhelming majority of members decide that keeping their membership is worth paying for again. → In other words, the overwhelming majority of members decide that keeping their membership is worth paying for again. 
+OK   L151 | That's recurring revenue. → That's recurring revenue. 
+DIFF L152 | That's predictable customer behaviour. → That's predictable customer behavior. 
+OK   L153 | And that's an enormous competitive advantage. → And that's an enormous competitive advantage. 
+OK   L154 | A traditional retailer has to convince customers to return every time they want to make a sale. → A traditional retailer has to convince customers to return every time they want to make a sale. 
+OK   L155 | Costco starts with a customer who has already paid to participate. → CostCo starts with a customer who has already paid to participate. 
+OK   L156 | Of course, that doesn't guarantee future purchases. → Of course, that doesn't guarantee future purchases. 
+OK   L157 | But it changes the relationship between the retailer and the customer. → But it changes the relationship between the retailer and the customer. 
+OK   L158 | And the company has built an entire business around that difference. → And the company has built an entire business around that difference. 
+OK   L159 | Here's the real genius of Costco. → Here's the real genius of Costco. 
+OK   L160 | It doesn't need to win every transaction. → It doesn't need to win every transaction. 
+OK   L161 | It doesn't need to sell you the most expensive version of every product. → It doesn't need to sell you the most expensive version of every product. 
+OK   L162 | It doesn't even need to maximize the profit on every shopping cart. → It doesn't even need to maximize the profit on every shopping cart. 
+OK   L163 | It needs to convince you that membership is worth keeping. → It needs to convince you that membership is worth keeping. 
+DIFF L164 | Because once you believe that, the economics start working in Costco's favour. → Because once you believe that, the economics start working in Costco's favor. 
+OK   L165 | You return. → You return. 
+OK   L166 | You buy more. → You buy more. 
+OK   L167 | You recommend it to friends. → You recommend it to friends. 
+OK   L168 | And when the membership renewal arrives, you have to decide whether walking away is worth losing access to the value you've come to expect. → And when the membership renewal arrives, you have to decide whether walking away is worth losing access to the value you've come to expect. 
+OK   L169 | But this model isn't invincible. → But this model isn't invincible. 
+DIFF L170 | Costco has to maintain its price advantage. → Cost Go has to maintain its price advantage. 
+OK   L171 | It has to keep suppliers competitive. → It has to keep suppliers competitive. 
+OK   L172 | It has to control operating expenses. → It has to control operating expenses. 
+OK   L173 | And it has to keep delivering enough value to justify the membership fee. → And it has to keep delivering enough value to justify the membership fee. 
+OK   L174 | If customers stop believing the savings are worth the annual payment, the entire flywheel becomes weaker. → If customers stop believing the savings are worth the annual payment, the entire flywheel becomes weaker. 
+OK   L175 | The company's greatest strength is also its greatest obligation. → The company's greatest strength is also its greatest obligation. 
+OK   L176 | It cannot simply become another expensive retailer. → It cannot simply become another expensive retailer. 
+OK   L177 | Because the promise of Costco is the business. → Because the promise of Costco is the business. 
+OK   L178 | Most retailers make money by selling you products. → Most retailers make money by selling you products. 
+OK   L179 | Costco built a business around selling you access to a better deal. → Costco built a business around selling you access to a better deal. 
+OK   L180 | And then it engineered almost everything else around keeping that promise. → And then it engineered almost everything else around keeping that promise. 
+DIFF L181 | The warehouses. The pallets. The limited selection. → The warehouses, the palates, the limited selection. 
+OK   L182 | The private-label products. The membership cards. → The Private Label Products, the membership cards. 
+OK   L183 | All of it serves one economic objective. → All of it serves one economic objective. 
+OK   L184 | Make customers believe they're getting more value than they're paying for. → Make customers believe they're getting more value than they're paying for. 
+OK   L185 | Because in retail, the most powerful customer isn't necessarily the one who spends the most money once. → Because in retail, the most powerful customer isn't necessarily the one who spends the most money once. 
+OK   L186 | It's the one who keeps coming back. → It's the one who keeps coming back. 
+OK   L187 | And Costco figured that out decades ago. → And Costco figured that out decades ago. 
+mismatches: 29 (lang=en, model=small)

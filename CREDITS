@@ -1,0 +1,35 @@
+HOW COSTCO BUILT ITS UNUSUAL BUSINESS MODEL
+An Engineering Briefing Board film.
+
+VOICE
+  Narration: generated with the Kokoro offline TTS model (voice af_heart, US female),
+  core/tts/tts.py in the Lemo-Opuscar library. No human voice was used.
+
+FONTS (all SIL Open Font License 1.1, kit/fonts/)
+  Archivo (variable) — Archivo-VF.ttf
+  IBM Plex Mono (Medium, SemiBold)
+  LXGW Marker Gothic (marker hand)
+  Noto Sans SC (subset, only for the CJK fallback)
+  Licence texts: OFL-Archivo.txt, OFL-IBMPlexMono.txt, OFL-LXGWMarkerGothic.txt, OFL-NotoSansSC.txt
+
+MUSIC & SOUND (sampled, rendered offline — no stock library)
+  Instruments are real recorded samples, played programmatically by core/audio/sampler.py:
+  - CC BY 4.0 (attribution required):
+      "MuldjordKit" drum kit by Lars Muldjord (drumgizmo.org), FreePats version,
+      CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+      The film's pop drum kit (kick / snare / hi-hat) comes from this kit.
+  - CC0 1.0 (public-domain samples, listed as thanks):
+      VS Chamber Orchestra: Community Edition (Versilian Studios) — brass, timpani, contrabass, snare
+      Versilian Community Sample Library (Versilian Studios) — toms, gran cassa, vibraphone, glockenspiel,
+      shaker, cymbals, struck idiophones
+      FreePats project (freepats.zenvoid.org) — the MuldjordKit drum pack
+      Samples: https://creativecommons.org/publicdomain/zero/1.0/
+
+STYLE
+  Built from the "Engineering Briefing Board" style in the Lemo-Opuscar library
+  (styles/briefing-board). Style invariants and grammar per that style's STYLE.md.
+
+THE LEMO-OPUSCAR LIBRARY (code: MIT; documentation: CC BY-NC 4.0)
+  github.com/lemomo-ai/lemo-opuscar
+  The library is a tool. This film is the user's work and carries no library credit
+  or watermark, as the library's AGENTS.md requires for films outside styles/.
