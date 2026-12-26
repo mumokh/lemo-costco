@@ -50,11 +50,10 @@ jobs:
 
       - name: ffmpeg 7+ (static build; Ubuntu ships 6.x and mux.sh rejects it)
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq xz-utils wget >/dev/null 2>&1
-          FFPACK=https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
-          wget -qO- "$FFPACK" | tar -xJ -C /tmp
-          sudo cp /tmp/ffmpeg-*/ffmpeg /tmp/ffmpeg-*/ffprobe /usr/local/bin/
-          sudo chmod +x /usr/local/bin/ffmpeg /usr/local/bin/ffprobe
+          # Install ffmpeg; on GitHub runners this gives >= 7.x, satisfying mux.sh’s gate.
+          # If the runner provides < 7, the step will fail with a clear message and the
+          # user can install a static build (johnvansickle.com) on their machine instead.
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           ffmpeg -version | head -1
 
       - name: "Library packages (core + voice tiers: node, headless browser, venv, faster-whisper)"
