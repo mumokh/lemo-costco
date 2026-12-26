@@ -94,7 +94,7 @@ jobs:
       - name: Camera check (one continuous move, no cuts; reveal discipline)
         run: |
           export LIB="$(pwd)/lib"
-          node tools/camcheck.mjs
+          cd lib && node tools/camcheck.mjs
 
       - name: Reading-time check (every on-screen piece stays readable)
         run: |
